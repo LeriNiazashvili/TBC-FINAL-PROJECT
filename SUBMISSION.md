@@ -23,9 +23,9 @@
 
 გამოგიგზავნით ჩემს ფინალურ პროექტს: „მომავლის პროფესიების გზამკვლევი".
 
-Front-End (Vercel): <ბმული>
-Back-End API (Render): <ბმული>
-GitHub Repository: <ბმული>
+Front-End (Vercel): https://tbc-final-project.vercel.app
+Back-End API (Render): https://tbc-final-project-73kh.onrender.com
+GitHub Repository: https://github.com/LeriNiazashvili/TBC-FINAL-PROJECT
 
 პრეზენტაცია თან ერთვის.
 
